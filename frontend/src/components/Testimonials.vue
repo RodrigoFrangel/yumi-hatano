@@ -93,7 +93,7 @@ function stopAutoPlay() {
 /*
 async function fetchDepoimentos() {
   try {
-    const response = await axios.get('http://localhost:3000/api/depoimentos/ativas');
+    const response = await axios.get(`${import.meta.env.VITE_API_URL}/api/depoimentos/ativas`);
     if (response.data && response.data.length > 0) {
       depoimentos.value = response.data;
     }

@@ -93,7 +93,7 @@
 import { ref, onMounted } from 'vue';
 import axios from 'axios';
 
-const apiUrl = 'http://localhost:3000/api/promocoes';
+const apiUrl = `${import.meta.env.VITE_API_URL}/api/promocoes`;
 
 const promocoes = ref([]);
 const isEditing = ref(false);

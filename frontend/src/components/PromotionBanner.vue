@@ -43,7 +43,7 @@ const descontoFormatado = computed(() => {
 
 async function fetchActivePromotion() {
   try {
-    const apiUrl = 'http://localhost:3000/api/promocoes/ativas';
+    const apiUrl = `${import.meta.env.VITE_API_URL}/api/promocoes/ativas`;
     const response = await axios.get(apiUrl);
     
     if (response.data && response.data.length > 0) {

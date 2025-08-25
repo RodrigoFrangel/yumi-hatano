@@ -63,7 +63,7 @@ onMounted(() => {
 async function updateEmail() {
   successMessage.value = '';
   try {
-    await axios.put(`http://localhost:3000/api/users/${currentUser.value.id}/email`, {
+    await axios.put(`${import.meta.env.VITE_API_URL}/api/users/${currentUser.value.id}/email`, {
       newEmail: newEmail.value
     });
     // Atualiza o e-mail localmente
@@ -89,7 +89,7 @@ async function updatePassword() {
   }
 
   try {
-    await axios.put(`http://localhost:3000/api/users/${currentUser.value.id}/password`, {
+    await axios.put(`${import.meta.env.VITE_API_URL}/api/users/${currentUser.value.id}/password`, {
       newPassword: newPassword.value
     });
     newPassword.value = '';

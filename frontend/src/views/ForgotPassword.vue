@@ -45,7 +45,7 @@ async function handleForgotPassword() {
   isLoading.value = true;
   successMessage.value = '';
   try {
-    const response = await axios.post('http://localhost:3000/api/auth/forgot-password', {
+    const response = await axios.post(`${import.meta.env.VITE_API_URL}/api/auth/forgot-password`, {
       email: email.value
     });
     successMessage.value = response.data.message;
